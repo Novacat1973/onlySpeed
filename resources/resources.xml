@@ -1,0 +1,7 @@
+<resources>
+    <fonts>
+        <font id="PenStation_100" filename="fonts/PenStation_100.fnt"/>
+        <font id="Monofonto_25" filename="fonts/Monofonto_25.fnt"/>
+        <font id="VipnagorgiallaRg_14" filename="fonts/VipnagorgiallaRg_14.fnt" filter="ABCDEFGHIJKLMNOPQRSTUVWXYZknmhps-/ " />
+    </fonts>
+</resources>

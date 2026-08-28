@@ -1,0 +1,142 @@
+[ @file = "Rez.mc"; @line = 1; ]
+module Rez {
+    [ @file = "Rez.mc"; @line = 1; ]
+    <init> {
+    }
+    [ @file = "Rez.mc"; @line = 2; ]
+    module Drawables {
+        [ @file = "Rez.mc"; @line = 2; ]
+        <init> {
+        }
+        [ @file = "Rez.mc"; @line = 3; ]
+        import Toybox.Lang;
+        [ @file = "Rez.mc"; @line = 4; @position = 19; initialized = true; ]
+        var LauncherIcon as Symbol;
+    }
+    [ @file = "Rez.mc"; @line = 6; ]
+    module Fonts {
+        [ @file = "Rez.mc"; @line = 6; ]
+        <init> {
+        }
+        [ @file = "Rez.mc"; @line = 7; ]
+        import Toybox.Lang;
+        [ @file = "Rez.mc"; @line = 8; @position = 19; initialized = true; ]
+        var PenStation_100 as Symbol;
+        [ @file = "Rez.mc"; @line = 9; @position = 19; initialized = true; ]
+        var Monofonto_25 as Symbol;
+        [ @file = "Rez.mc"; @line = 10; @position = 19; initialized = true; ]
+        var VipnagorgiallaRg_14 as Symbol;
+    }
+    [ @file = "Rez.mc"; @line = 12; ]
+    module JsonData {
+        [ @file = "Rez.mc"; @line = 12; ]
+        <init> {
+        }
+    }
+    [ @file = "Rez.mc"; @line = 14; ]
+    module Layouts {
+        [ @file = "Rez.mc"; @line = 14; ]
+        <init> {
+        }
+        [ @file = "Rez.mc"; @line = 15; ]
+        import Toybox.Lang;
+        [ @file = "Rez.mc"; @line = 16; ]
+        using Toybox.WatchUi;
+        [ @file = "Rez.mc"; @line = 17; ]
+        using Toybox.WatchUi as :Ui;
+        [ @file = "Rez.mc"; @line = 18; ]
+        using Toybox.Graphics;
+        [ @file = "Rez.mc"; @line = 19; ]
+        using Toybox.Graphics as :Gfx;
+        [ @file = "Rez.mc"; @line = 21; ]
+        function MainLayout(dc as Graphics.Dc) as Array<WatchUi.Drawable> {
+Rez_mc_21_70_start:
+[ "Rez.mc" 24 0 ]
+            [ "Rez_mc_21_70_start" "Rez_mc_21_70_stop" ]
+            %rez_cmp_local_custom_drawable_49311306912872781921.1 = local;
+            %tmp.4 = getv ? :Background;
+            %tmp.1 = newc %tmp.4 ();
+            lputv %rez_cmp_local_custom_drawable_49311306912872781921.1 %tmp.1;
+[ "Rez.mc" 25 0 ]
+            [ "Rez_mc_21_70_start" "Rez_mc_21_70_stop" ]
+            %rez_cmp_local_text_value.2 = local;
+            %tmp.7 = getm $.Toybox.WatchUi;
+            %tmp.8 = getv function ? %tmp.7 :Text;
+            %tmp.9 = newd 6;
+            %tmp.11 = const :identifier;
+            %tmp.12 = "value";
+            %tmp.13 = dup %tmp.9;
+            %tmp.14 = aputv %tmp.13 %tmp.11 %tmp.12;
+            %tmp.16 = const :color;
+            %tmp.17 = getm $.Toybox.Graphics;
+            %tmp.18 = getv %tmp.17 :COLOR_WHITE;
+            %tmp.19 = dup %tmp.14;
+            %tmp.20 = aputv %tmp.19 %tmp.16 %tmp.18;
+            %tmp.22 = const :locX;
+            %tmp.23 = lgetv %dc;
+            %tmp.24 = getv function %tmp.23 :getWidth;
+            %tmp.25 = invoke %tmp.23 %tmp.24();
+            %tmp.26 = 0.5;
+            %tmp.27 = mul %tmp.25 %tmp.26;
+            %tmp.28 = dup %tmp.20;
+            %tmp.29 = aputv %tmp.28 %tmp.22 %tmp.27;
+            %tmp.31 = const :locY;
+            %tmp.32 = lgetv %dc;
+            %tmp.33 = getv function %tmp.32 :getHeight;
+            %tmp.34 = invoke %tmp.32 %tmp.33();
+            %tmp.35 = lgetv %dc;
+            %tmp.36 = getv function %tmp.35 :getFontHeight;
+            %tmp.37 = getm $.Toybox.Graphics;
+            %tmp.38 = getv %tmp.37 :FONT_NUMBER_THAI_HOT;
+            %tmp.39 = invoke %tmp.35 %tmp.36(%tmp.38);
+            %tmp.40 = sub %tmp.34 %tmp.39;
+            %tmp.41 = 0.5;
+            %tmp.42 = mul %tmp.40 %tmp.41;
+            %tmp.43 = dup %tmp.29;
+            %tmp.44 = aputv %tmp.43 %tmp.31 %tmp.42;
+            %tmp.46 = const :justification;
+            %tmp.47 = getm $.Toybox.Graphics;
+            %tmp.48 = getv %tmp.47 :TEXT_JUSTIFY_CENTER;
+            %tmp.49 = dup %tmp.44;
+            %tmp.50 = aputv %tmp.49 %tmp.46 %tmp.48;
+            %tmp.52 = const :font;
+            %tmp.53 = getm $.Toybox.Graphics;
+            %tmp.54 = getv %tmp.53 :FONT_NUMBER_THAI_HOT;
+            %tmp.55 = dup %tmp.50;
+            %tmp.56 = aputv %tmp.55 %tmp.52 %tmp.54;
+            %tmp.5 = newc %tmp.8 (%tmp.56);
+            lputv %rez_cmp_local_text_value.2 %tmp.5;
+[ "Rez.mc" 27 8 ]
+            %tmp.57 = newa Array<WatchUi.Drawable> 2;
+            %tmp.59 = lgetv %rez_cmp_local_custom_drawable_49311306912872781921.1;
+            %tmp.60 = dup %tmp.57;
+            %tmp.61 = aputv %tmp.60 0 %tmp.59;
+            %tmp.63 = lgetv %rez_cmp_local_text_value.2;
+            %tmp.64 = dup %tmp.61;
+            %tmp.65 = aputv %tmp.64 1 %tmp.63;
+            ret %tmp.65;
+Rez_mc_21_70_stop:
+        }
+    }
+    [ @file = "Rez.mc"; @line = 32; ]
+    module Menus {
+        [ @file = "Rez.mc"; @line = 32; ]
+        <init> {
+        }
+    }
+    [ @file = "Rez.mc"; @line = 34; ]
+    module Strings {
+        [ @file = "Rez.mc"; @line = 34; ]
+        <init> {
+        }
+        [ @file = "Rez.mc"; @line = 35; ]
+        import Toybox.Lang;
+        [ @file = "Rez.mc"; @line = 36; @position = 19; initialized = true; ]
+        var label as Symbol;
+        [ @file = "Rez.mc"; @line = 37; @position = 19; initialized = true; ]
+        var AppName as Symbol;
+    }
+}
+[ @file = "Rez.mc"; @line = 1; ]
+<init> {
+}
